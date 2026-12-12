@@ -1010,3 +1010,9 @@ a.rsvp-btn{ display:block; text-decoration:none; text-align:center; }
 .zt-credit{ display:flex; align-items:center; justify-content:center; gap:6px; background:var(--deep-green); padding:14px 0 calc(16px + env(safe-area-inset-bottom)); font-family:var(--font-body); font-size:10.5px; letter-spacing:.22em; text-transform:uppercase; color:rgba(247,252,251,.72); text-decoration:none; }
 .zt-credit b{ color:var(--gold-soft); font-weight:600; }
 .zt-credit svg{ width:13px; height:13px; fill:var(--gold-soft); }
+.family-rsvp{ display:inline-flex; align-items:center; gap:8px; margin-top:16px; padding:11px 20px; border:1px solid var(--deep-green); background:var(--deep-green); color:var(--jasmine); text-decoration:none; font-family:var(--font-body); font-size:11px; font-weight:600; letter-spacing:.2em; text-transform:uppercase; transition:background .3s, border-color .3s; }
+.family-rsvp:hover,.family-rsvp:active{ background:var(--turq); border-color:var(--turq); }
+.family-rsvp svg{ width:15px; height:15px; fill:var(--gold-soft); }
+.family-rsvp small{ font-size:11px; font-weight:500; letter-spacing:.08em; opacity:.85; padding-left:8px; border-left:1px solid rgba(247,252,251,.35); }
+.regards-list{ list-style:none; padding:0; margin:10px 0 0; }
+.regards-list li{ font-family:var(--font-display); font-weight:600; font-size:clamp(22px,5.4vw,28px); color:var(--deep-green); line-height:1.7; }
